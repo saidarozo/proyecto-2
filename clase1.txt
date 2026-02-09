@@ -1,5 +1,10 @@
 Esta es la preparacion de la clase git 
-Esta clae es para 25 estudiantes 
+Esta clae es para 5 estudiantes 
+Nancy Ortega
+María Rodríguez
+Milena Roa 
+Pablo Ruíz 
+Carlos Suarez
 y para la especialización 
 desarrolo de aplicaciones moviles.
 
